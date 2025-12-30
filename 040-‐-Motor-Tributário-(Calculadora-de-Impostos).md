@@ -1,4 +1,4 @@
-# Motor Tributário SPEDIR: Cálculo Precisa de Impostos Brasileiros
+# Cálculo Preciso de Impostos Brasileiros
 
 O Motor Tributário do SPEDIR é o núcleo de processamento matemático que implementa as complexas regras de cálculo dos impostos brasileiros com precisão absoluta, garantindo conformidade com a legislação fiscal e consistência em todos os cenários operacionais.
 
